@@ -1,6 +1,6 @@
-# Open Source Growth Plan
+# Project Growth Plan
 
-This project should grow through real use, not artificial metrics.
+This project should grow as a useful study-note conversion tool for students who already use Markdown and Anki.
 
 ## Near-term goals
 
@@ -16,15 +16,3 @@ This project should grow through real use, not artificial metrics.
 - Release notes showing steady maintenance.
 - Download or clone statistics from GitHub and PyPI if the package is published.
 - Examples of study groups or students using the generated Anki CSV files.
-
-## What not to do
-
-- Do not buy stars.
-- Do not create fake contributor accounts.
-- Do not claim the project is widely used before it is.
-- Do not apply to open source grant programs with misleading adoption metrics.
-
-## Possible Codex for Open Source path
-
-OpenAI's program is intended for maintainers of important open source projects. A credible future application should be based on real maintenance evidence: public repository activity, users, releases, project importance, and a clear explanation of how Codex/API credits improve open source maintenance.
-

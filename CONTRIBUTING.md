@@ -27,5 +27,4 @@ pytest
 
 ## Maintainer policy
 
-The project should grow through real use. Do not buy stars, fake downloads, or use misleading claims in issue templates, docs, or program applications.
-
+Keep the project focused on practical study workflows, clear documentation, and small changes that users can understand.

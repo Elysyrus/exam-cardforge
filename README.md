@@ -66,6 +66,15 @@ A: 因为括号匹配具有“后打开的先关闭”的特点，正好对应�
 :::
 ```
 
+Decks can be attached with `deck=`:
+
+```markdown
+:::card tags=408,os deck=408::OS
+Q: 进程和程序的核心区别是什么？
+A: 程序是静态代码，进程是程序在某次运行中的动态实体。
+:::
+```
+
 Multi-line cards are supported:
 
 ```markdown
@@ -78,6 +87,18 @@ A:
 :::
 ```
 
+## Cloze syntax
+
+Use `:::cloze` blocks for Anki Cloze cards:
+
+```markdown
+:::cloze tags=408,co,memory deck=408::ComputerOrganization
+局部性原理包括{{c1::时间局部性}}和{{c2::空间局部性}}。
+:::
+```
+
+The generated CSV includes `Front`, `Back`, `Tags`, `Deck`, and `Note Type` columns. In Anki, map Cloze rows to the `Cloze` note type.
+
 ## Import into Anki
 
 1. Run `exam-cardforge build`.
@@ -88,16 +109,10 @@ A:
 
 ## Roadmap
 
-- Support cloze deletion cards.
-- Add deck and subdeck fields.
-- Add a Chinese 408 note template pack.
 - Add GitHub Action examples for publishing generated card packs.
-
-## OpenAI Codex for Open Source eligibility note
-
-This repository is only a starting point. It does not automatically qualify for OpenAI's Codex for Open Source program.
-
-To become a credible application later, the project needs real public usage, active maintenance, issues or pull requests from users, release history, and evidence that it matters to a community. Do not fake stars, downloads, maintainer status, or adoption metrics.
+- Add more note validation rules.
+- Add package publishing documentation.
+- Add template packs for Math I and English reading review.
 
 ## Contributing
 

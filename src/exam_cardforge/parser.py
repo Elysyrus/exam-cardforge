@@ -14,12 +14,14 @@ def parse_document(text: str, source: str = "<string>") -> list[Card]:
 
     while index < len(lines):
         stripped = lines[index].strip()
-        if not stripped.startswith(":::card"):
+        if not stripped.startswith(":::card") and not stripped.startswith(":::cloze"):
             index += 1
             continue
 
         start_line = index + 1
-        attrs = _parse_attrs(stripped.removeprefix(":::card").strip(), source, start_line)
+        block_type = "cloze" if stripped.startswith(":::cloze") else "card"
+        raw_attrs = stripped.removeprefix(f":::{block_type}").strip()
+        attrs = _parse_attrs(raw_attrs, source, start_line)
         body: list[str] = []
         index += 1
 
@@ -30,7 +32,10 @@ def parse_document(text: str, source: str = "<string>") -> list[Card]:
         if index >= len(lines):
             raise ParseError(f"{source}:{start_line}: card block is not closed with :::")
 
-        card = _parse_card_body(body, attrs, source, start_line)
+        if block_type == "cloze":
+            card = _parse_cloze_body(body, attrs, source, start_line)
+        else:
+            card = _parse_card_body(body, attrs, source, start_line)
         card.validate()
         cards.append(card)
         index += 1
@@ -113,7 +118,31 @@ def _parse_card_body(
         front="\n".join(front_lines).strip(),
         back="\n".join(back_lines).strip(),
         tags=tags,
+        deck=attrs.get("deck", "").strip(),
         source=source,
         line=line,
     )
 
+
+def _parse_cloze_body(
+    body: list[str],
+    attrs: dict[str, str],
+    source: str,
+    line: int,
+) -> Card:
+    text = "\n".join(body).strip()
+    tags = tuple(
+        tag.strip()
+        for tag in attrs.get("tags", "").replace(";", ",").split(",")
+        if tag.strip()
+    )
+
+    return Card(
+        front=text,
+        back="",
+        tags=tags,
+        deck=attrs.get("deck", "").strip(),
+        note_type="Cloze",
+        source=source,
+        line=line,
+    )

@@ -18,7 +18,12 @@ exam-cardforge lint examples/408.md
 exam-cardforge build examples/408.md -o dist/408-anki.csv
 ```
 
-4. Update `CHANGELOG.md`.
-5. Create a Git tag.
-6. Publish a GitHub release.
+4. Check the 408 templates.
 
+```bash
+exam-cardforge lint examples/templates
+```
+
+5. Update `CHANGELOG.md`.
+6. Create a Git tag.
+7. Publish a GitHub release.
