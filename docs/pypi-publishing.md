@@ -1,6 +1,6 @@
 # PyPI Publishing
 
-This project is prepared for PyPI Trusted Publishing from GitHub Actions.
+This project publishes to PyPI through Trusted Publishing from GitHub Actions.
 
 ## Package name
 
@@ -27,7 +27,7 @@ In PyPI, configure a Trusted Publisher with:
 - Workflow name: `publish.yml`
 - Environment name: `pypi`
 
-After that, run the `Publish to PyPI` workflow manually from GitHub Actions. It will build the package and upload it to PyPI without storing a PyPI API token in the repository.
+Run the `Publish to PyPI` workflow manually from GitHub Actions. It will build the package and upload it to PyPI without storing a PyPI API token in the repository.
 
 ## Manual upload fallback
 

@@ -10,6 +10,8 @@ This file records public maintenance decisions and release direction.
 - Added 408-oriented example templates.
 - Closed implemented roadmap issues after release.
 - Added project positioning and a public roadmap.
+- Published `exam-cardforge` 0.3.0 to PyPI through GitHub Actions Trusted Publishing.
+- Verified `pip install exam-cardforge` in a clean environment.
 
 ## Current focus
 

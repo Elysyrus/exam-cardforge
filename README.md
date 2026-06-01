@@ -30,7 +30,7 @@ The project goal is practical and modest:
 
 ## Install
 
-From PyPI, after the package is published:
+From PyPI:
 
 ```bash
 python -m pip install exam-cardforge
