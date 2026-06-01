@@ -27,7 +27,7 @@ In PyPI, configure a Trusted Publisher with:
 - Workflow name: `publish.yml`
 - Environment name: `pypi`
 
-After that, create a GitHub release. The publish workflow will build the package and upload it to PyPI without storing a PyPI API token in the repository.
+After that, run the `Publish to PyPI` workflow manually from GitHub Actions. It will build the package and upload it to PyPI without storing a PyPI API token in the repository.
 
 ## Manual upload fallback
 
