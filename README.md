@@ -1,8 +1,21 @@
 # Exam Cardforge
 
-Exam Cardforge turns structured Markdown notes into CSV files that can be imported into Anki.
+Exam Cardforge is a lightweight Markdown-to-Anki toolkit for exam review workflows.
 
-It is designed for exam review notes, course notes, and wrong-question notebooks. The first built-in example targets Chinese CS postgraduate entrance exam review, especially 408.
+It helps students and study groups keep notes readable in Markdown while exporting reusable flashcards for Anki. The first built-in templates target Chinese CS postgraduate entrance exam review, especially 408.
+
+## Project positioning
+
+Exam Cardforge is designed for people who already write course notes, wrong-question notes, or review summaries in Markdown and want a low-friction path into spaced repetition.
+
+The project focuses on:
+
+- human-readable Markdown syntax;
+- Anki-compatible CSV export;
+- exam-oriented note organization with tags, decks, and cloze cards;
+- small, dependency-light Python code that new contributors can understand.
+
+This is not a question bank. It is a conversion and validation tool for notes that users own and maintain.
 
 ## Why this project exists
 
@@ -109,10 +122,7 @@ The generated CSV includes `Front`, `Back`, `Tags`, `Deck`, and `Note Type` colu
 
 ## Roadmap
 
-- Add GitHub Action examples for publishing generated card packs.
-- Add more note validation rules.
-- Add package publishing documentation.
-- Add template packs for Math I and English reading review.
+See `ROADMAP.md` for the active maintenance plan.
 
 ## Contributing
 
