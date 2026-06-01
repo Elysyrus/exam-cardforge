@@ -28,6 +28,26 @@ The project goal is practical and modest:
 - export Anki-compatible CSV;
 - keep the format simple enough for beginners to understand and contribute.
 
+## Install
+
+From PyPI, after the package is published:
+
+```bash
+python -m pip install exam-cardforge
+```
+
+From GitHub:
+
+```bash
+python -m pip install "exam-cardforge @ git+https://github.com/Elysyrus/exam-cardforge.git"
+```
+
+Verify the command is available:
+
+```bash
+exam-cardforge --help
+```
+
 ## Install for local development
 
 ```bash

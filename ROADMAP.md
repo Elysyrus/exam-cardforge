@@ -6,10 +6,10 @@ This roadmap keeps the project focused on practical study workflows and small re
 
 Goal: make Exam Cardforge easy to install and test outside a local checkout.
 
-- Prepare PyPI packaging documentation.
-- Add package build checks.
-- Publish installation instructions for normal users.
-- Add CI after the repository token has workflow permission.
+- Prepare PyPI packaging documentation. Done.
+- Add package build checks. Done.
+- Publish installation instructions for normal users. Done.
+- Add CI after the repository token has workflow permission. Done.
 
 ## v0.4.0 - Better validation
 
